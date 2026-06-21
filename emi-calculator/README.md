@@ -1,16 +1,65 @@
-# React + Vite
+# EMI Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and free EMI Calculator built using React and Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Calculate Monthly EMI
+* Calculate Total Interest Payable
+* Calculate Total Amount Payable
+* Responsive and clean UI
+* Fast and lightweight
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* Vite
+* CSS3
 
-## Expanding the ESLint configuration
+## Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Add your Vercel URL here:
+
+https://your-vercel-url.vercel.app
+
+## Screenshots
+
+(Add a screenshot after deployment)
+
+## How It Works
+
+Enter:
+
+* Loan Amount
+* Interest Rate (%)
+* Loan Tenure (Years)
+
+Click **Calculate EMI** to view:
+
+* Monthly EMI
+* Total Interest
+* Total Amount Payable
+
+## Run Locally
+
+```bash
+git clone https://github.com/yourusername/emi-calculator.git
+
+cd emi-calculator
+
+npm install
+
+npm run dev
+```
+
+## Author
+
+Harsh Tiwari
+
+Email: [harshcloud3@gmail.com](mailto:harshcloud3@gmail.com)
+
+## Built For
+
+Digital Heroes Trial Task
+
+Built using free tools and deployed on Vercel.
